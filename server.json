@@ -3,8 +3,12 @@
   "name": "com.file10dlc/file10dlc",
   "title": "File10DLC",
   "description": "Inspect a business website for 10DLC (A2P SMS) rejection reasons and explain rejection codes.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://file10dlc.com",
+  "repository": {
+    "url": "https://github.com/cameron-creations/file10dlc-mcp",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
