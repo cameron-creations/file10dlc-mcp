@@ -1,5 +1,7 @@
 # File10DLC MCP server
 
+![File10DLC: 10DLC checks for assistants. A remote MCP server at file10dlc.com/mcp with 3 tools, no sign-in and nothing to install.](images/banner.png)
+
 A remote MCP server that lets an AI assistant inspect a business website for the published reasons
 10DLC (A2P SMS) brand and campaign registrations are rejected in the United States, and explain
 10DLC rejection codes.
