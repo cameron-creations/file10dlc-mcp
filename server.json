@@ -3,8 +3,24 @@
   "name": "com.file10dlc/file10dlc",
   "title": "File10DLC",
   "description": "Inspect a business website for 10DLC (A2P SMS) rejection reasons and explain rejection codes.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://file10dlc.com",
+  "icons": [
+    {
+      "src": "https://file10dlc.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    },
+    {
+      "src": "https://file10dlc.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/cameron-creations/file10dlc-mcp",
     "source": "github"
